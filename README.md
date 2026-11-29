@@ -126,22 +126,22 @@ PURPOSE  : Its an upgraded portfolio of mine totally vibecoded
 REPO     : github.com/Joshua-zlitch/Portfolio-2.0
 ```
 
-#### `[04]` [Project-Tartarus](https://github.com/Joshua-zlitch/Project-Tartarus)
+#### `[04]` [heart-sync-protocol](https://github.com/Joshua-zlitch/heart-sync-protocol)
+```
+COMMITS  : 6
+LANGUAGE : TypeScript
+STATUS   : INDEXED
+PURPOSE  : Active repository codebase.
+REPO     : github.com/Joshua-zlitch/heart-sync-protocol
+```
+
+#### `[05]` [Project-Tartarus](https://github.com/Joshua-zlitch/Project-Tartarus)
 ```
 COMMITS  : 3
 LANGUAGE : TypeScript
 STATUS   : INDEXED
 PURPOSE  : AI Playground
 REPO     : github.com/Joshua-zlitch/Project-Tartarus
-```
-
-#### `[05]` [Tax-Buddy](https://github.com/Joshua-zlitch/Tax-Buddy)
-```
-COMMITS  : 3
-LANGUAGE : JavaScript
-STATUS   : INDEXED
-PURPOSE  : A website built by cursor , only for the purpose  of knowing the amount of tax paid and the contributions
-REPO     : github.com/Joshua-zlitch/Tax-Buddy
 ```
 
 <!-- PROJECT_INDEX_END -->
