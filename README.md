@@ -117,22 +117,22 @@ PURPOSE  : Its an upgraded portfolio of mine totally vibecoded
 REPO     : github.com/Joshua-zlitch/Portfolio-2.0
 ```
 
-#### `[03]` [heart-sync-protocol](https://github.com/Joshua-zlitch/heart-sync-protocol)
+#### `[03]` [Project-Tartarus](https://github.com/Joshua-zlitch/Project-Tartarus)
+```
+COMMITS  : 7
+LANGUAGE : TypeScript
+STATUS   : INDEXED
+PURPOSE  : AI Playground
+REPO     : github.com/Joshua-zlitch/Project-Tartarus
+```
+
+#### `[04]` [heart-sync-protocol](https://github.com/Joshua-zlitch/heart-sync-protocol)
 ```
 COMMITS  : 6
 LANGUAGE : TypeScript
 STATUS   : INDEXED
 PURPOSE  : Active repository codebase.
 REPO     : github.com/Joshua-zlitch/heart-sync-protocol
-```
-
-#### `[04]` [Project-Tartarus](https://github.com/Joshua-zlitch/Project-Tartarus)
-```
-COMMITS  : 4
-LANGUAGE : TypeScript
-STATUS   : INDEXED
-PURPOSE  : AI Playground
-REPO     : github.com/Joshua-zlitch/Project-Tartarus
 ```
 
 #### `[05]` [Tax-Buddy](https://github.com/Joshua-zlitch/Tax-Buddy)
