@@ -108,7 +108,25 @@ PURPOSE  : ANNEX - AI-powered Media & Information Literacy platform
 REPO     : github.com/Joshua-zlitch/Annex
 ```
 
-#### `[02]` [Portfolio-2.0](https://github.com/Joshua-zlitch/Portfolio-2.0)
+#### `[02]` [Korkai-Interactives](https://github.com/Joshua-zlitch/Korkai-Interactives)
+```
+COMMITS  : 19
+LANGUAGE : TypeScript
+STATUS   : INDEXED
+PURPOSE  : Studio website
+REPO     : github.com/Joshua-zlitch/Korkai-Interactives
+```
+
+#### `[03]` [Atlas-Remake](https://github.com/Joshua-zlitch/Atlas-Remake)
+```
+COMMITS  : 17
+LANGUAGE : TypeScript
+STATUS   : INDEXED
+PURPOSE  : An AI companion that works with you just like Jarvis and Tars
+REPO     : github.com/Joshua-zlitch/Atlas-Remake
+```
+
+#### `[04]` [Portfolio-2.0](https://github.com/Joshua-zlitch/Portfolio-2.0)
 ```
 COMMITS  : 14
 LANGUAGE : TypeScript
@@ -117,31 +135,13 @@ PURPOSE  : Its an upgraded portfolio of mine totally vibecoded
 REPO     : github.com/Joshua-zlitch/Portfolio-2.0
 ```
 
-#### `[03]` [Korkai-Interactives](https://github.com/Joshua-zlitch/Korkai-Interactives)
-```
-COMMITS  : 9
-LANGUAGE : TypeScript
-STATUS   : INDEXED
-PURPOSE  : Studio website
-REPO     : github.com/Joshua-zlitch/Korkai-Interactives
-```
-
-#### `[04]` [Project-Tartarus](https://github.com/Joshua-zlitch/Project-Tartarus)
+#### `[05]` [Project-Tartarus](https://github.com/Joshua-zlitch/Project-Tartarus)
 ```
 COMMITS  : 7
 LANGUAGE : TypeScript
 STATUS   : INDEXED
 PURPOSE  : AI Playground
 REPO     : github.com/Joshua-zlitch/Project-Tartarus
-```
-
-#### `[05]` [heart-sync-protocol](https://github.com/Joshua-zlitch/heart-sync-protocol)
-```
-COMMITS  : 6
-LANGUAGE : TypeScript
-STATUS   : INDEXED
-PURPOSE  : Active repository codebase.
-REPO     : github.com/Joshua-zlitch/heart-sync-protocol
 ```
 
 <!-- PROJECT_INDEX_END -->
