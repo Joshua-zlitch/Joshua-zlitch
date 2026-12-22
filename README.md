@@ -110,7 +110,7 @@ REPO     : github.com/Joshua-zlitch/Annex
 
 #### `[02]` [Korkai-Interactives](https://github.com/Joshua-zlitch/Korkai-Interactives)
 ```
-COMMITS  : 23
+COMMITS  : 24
 LANGUAGE : TypeScript
 STATUS   : INDEXED
 PURPOSE  : Studio website
