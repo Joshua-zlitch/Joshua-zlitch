@@ -99,22 +99,22 @@ ORDER   : DESCENDING
 SOURCE  : GITHUB REPOSITORIES (EXCLUDING FORKS & PROFILE KERNEL)
 ```
 
-#### `[01]` [Annex](https://github.com/Joshua-zlitch/Annex)
+#### `[01]` [Korkai-Interactives](https://github.com/Joshua-zlitch/Korkai-Interactives)
+```
+COMMITS  : 28
+LANGUAGE : TypeScript
+STATUS   : INDEXED
+PURPOSE  : Studio website
+REPO     : github.com/Joshua-zlitch/Korkai-Interactives
+```
+
+#### `[02]` [Annex](https://github.com/Joshua-zlitch/Annex)
 ```
 COMMITS  : 28
 LANGUAGE : Python
 STATUS   : INDEXED
 PURPOSE  : ANNEX - AI-powered Media & Information Literacy platform
 REPO     : github.com/Joshua-zlitch/Annex
-```
-
-#### `[02]` [Korkai-Interactives](https://github.com/Joshua-zlitch/Korkai-Interactives)
-```
-COMMITS  : 27
-LANGUAGE : TypeScript
-STATUS   : INDEXED
-PURPOSE  : Studio website
-REPO     : github.com/Joshua-zlitch/Korkai-Interactives
 ```
 
 #### `[03]` [Atlas-Remake](https://github.com/Joshua-zlitch/Atlas-Remake)
